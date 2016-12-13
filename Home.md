@@ -1,6 +1,6 @@
 # Projekt aplikacji radia internetowego dla radiowęzłów.
 
-Celem projektu jest stworzenie aplikacji webowej, służącej do sterowania radiowęzłem za pomocą serwisu webowego.
+Celem projektu jest stworzenie aplikacji webowej, służącej do sterowania radiowęzłem za pomocą serwisu webowego. Aplikacja może zostać zastosowana w szkołach, firmach i placówkach gdzie puszczana jest muzyka z wykorzystaniem radiowęzła. Ułatwi ona zarządzanie uruchamianymi stacjami radia poprzez stronę internetową.
 
 Użytkownik po zalogowaniu będzie mógł uruchamiać stacje radia internetowego lub zatrzymywać działanie radia internetowego. Dodatkowo będzie mógł dodawać nowych użytkowników którzy będą mogli się zalogować i zarządzać radiem oraz dodawać "ulubione" stacje radia internetowego.
 
