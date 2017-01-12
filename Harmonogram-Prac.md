@@ -1,4 +1,4 @@
-**5 grudnia 2016 (I spotkanie projektowe)**
+**14 grudnia 2016 (I spotkanie projektowe)**
 
 	Przygotowane zostanie:
 		Pomysł na projekt - Rybak, Skorupski
