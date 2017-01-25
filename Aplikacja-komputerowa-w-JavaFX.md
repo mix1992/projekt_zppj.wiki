@@ -1,4 +1,4 @@
-Aplikacja komputerowa zostanie napisana z wykorzystaniem JavaFx. 
+Aplikacja komputerowa zostanie napisana z wykorzystaniem JavaFx oraz Retrofit 2.0. 
 
 Umożliwiać będzie użytkownikowi:
 
